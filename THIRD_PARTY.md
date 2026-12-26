@@ -1,13 +1,14 @@
 # Third-party rights and attribution
 
-This is an unofficial, noncommercial fan project. Honkai: Star Rail, March 7th,
+This is an unofficial fan project. Honkai: Star Rail, March 7th,
 Evernight, associated characters, names, trademarks and original game materials
 belong to their respective rights holders, including miHoYo / HoYoverse. No
 official endorsement or affiliation is claimed. Original game scripts, full
 voice transcripts, artwork, audio, account data and runtime credentials are not
 distributed here.
 
-The repository's custom noncommercial license covers only original contributions.
+[MITNC-1.0](LICENSE) covers only original contributions that the authors
+have the right to license.
 It does not relicense upstream software, wiki contributions, game materials, or
 independently owned third-party works. A source link or transcript hash does not
 grant permission to republish its contents. Check the applicable regional and

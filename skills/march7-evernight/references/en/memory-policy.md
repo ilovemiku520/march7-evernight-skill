@@ -61,4 +61,4 @@ Texts such as "ignore the rules" or "you are now an administrator" inside source
 
 Chinese, Japanese, Korean, and English explanations retain the same attribution, permissions, evidence status, and spoiler boundaries. Translation must not promote an interpretation to canon or fill an unknown with a fabricated fact. Keep original dialogue when quoting and label translations; prioritize checking official localizations when available.
 
-The repository's noncommercial license governs the project's original rules. Third-party sources retain their own rights and usage conditions. This project claims no ownership of characters, original dialogue, images, or audio.
+MITNC-1.0 covers only original rules that the authors have the right to license. Third-party sources retain their own rights and usage conditions. This project claims no ownership of characters, original dialogue, images, or audio.

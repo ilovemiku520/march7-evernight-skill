@@ -2,7 +2,7 @@
 
 [中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
-A noncommercial fan-roleplay character dialogue Skill based on Honkai: Star Rail. It includes persona and expression rules, external fixed-memory summaries, a source index, and an optional AstrBot + NapCat QQ adapter. Rights to the characters and the original work belong to their respective rights holders; this project is not an official miHoYo product.
+A fan-made character dialogue Skill based on Honkai: Star Rail. It includes persona and expression rules, external fixed-memory summaries, a source index, and an optional AstrBot + NapCat QQ adapter. Rights to the characters and the original work belong to their respective rights holders. This fan project is unaffiliated with miHoYo.
 
 ## Using the Skill
 
@@ -28,6 +28,8 @@ Enabling computer operations allows file reading, writing, appending, directory 
 
 ## Licensing
 
-The project's original code, rules, and summaries are governed by the [noncommercial license](LICENSE); the English text of the license is authoritative. It permits personal noncommercial use, modification, and noncommercial redistribution with attribution, and prohibits selling, paid bots, paid APIs, advertising monetization, and other commercial uses. Third-party software and original-work assets retain their existing licenses and rights; this license does not grant new rights for them. The source provided here is noncommercial source code and cannot be described as an OSI open-source license.
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE) covers only original code, rules, summaries, and other contributions that the authors have the right to license. Section 2 excludes Anthropic, its affiliates, and the other parties it defines. Characters, game assets, and third-party software retain their respective rights and licenses.
+
+The license and file hashes in the [release audit](release-audit.json) apply to v1.0.0 only.
 
 [Persona Rules](skills/march7-evernight/references/en/persona-rules.md) · [Third-Party Rights Notice](THIRD_PARTY.md) · [Validation Record](qq-adapter/VALIDATION.md)
